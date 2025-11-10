@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizzaria Felix - Todos os Sabores</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="fundo-todas">
+  <header>
+    <img src="img/gustavo.png" alt="Chef Gustavo" class="header-img" />
+    <h1>🍕 Pizzaria Felix</h1>
+  </header>
+
+  <main>
+    <label for="filtro">Filtrar por categoria:</label>
+    <select id="filtro" onchange="mudarPagina()">
+      <option value="index.html">Todas</option>
+      <option value="tradicional.html">Tradicional</option>
+      <option value="vegana.html">Vegana</option>
+      <option value="doce.html">Doce</option>
+    </select>
+
+    <div class="card-container">
+      <div class="card">
+  <img src="img/pizza-calabresa.jpg" alt="Pizza Calabresa">
+  <h3>Calabresa</h3>
+  <p>Calabresa, cebola, mussarela.</p>
+  <span>R$ 39,90</span>
+  <a href="https://wa.me/5513912345678?text=Olá! Quero pedir uma pizza Calabresa." class="pedido-btn" target="_blank">Pedir pelo WhatsApp</a>
+</div>
+
+<div class="card">
+  <img src="img/pizza-marguerita.jpg" alt="Pizza Marguerita">
+  <h3>Marguerita</h3>
+  <p>Tomate, manjericão, mussarela.</p>
+  <span>R$ 42,90</span>
+  <a href="https://wa.me/5513912345678?text=Olá! Quero pedir uma pizza Marguerita." class="pedido-btn" target="_blank">Pedir pelo WhatsApp</a>
+</div>
+
+<div class="card">
+  <img src="img/pizza-portuguesa.jpg" alt="Pizza Portuguesa">
+  <h3>Portuguesa</h3>
+  <p>Presunto, ovos, cebola, azeitona.</p>
+  <span>R$ 45,90</span>
+  <a href="https://wa.me/5513912345678?text=Olá! Quero pedir uma pizza Portuguesa." class="pedido-btn" target="_blank">Pedir pelo WhatsApp</a>
+</div>
+
+<div class="card">
+  <img src="img/pizza-frango.jpg" alt="Pizza Frango com Catupiry">
+  <h3>Frango com Catupiry</h3>
+  <p>Frango desfiado, catupiry.</p>
+  <span>R$ 46,90</span>
+  <a href="https://wa.me/5513912345678?text=Olá! Quero pedir uma pizza Frango com Catupiry." class="pedido-btn" target="_blank">Pedir pelo WhatsApp</a>
+</div>
+
+<div class="card">
+  <img src="img/pizza-quatroqueijos.jpg" alt="Pizza Quatro Queijos">
+  <h3>Quatro Queijos</h3>
+  <p>Mussarela, provolone, gorgonzola, parmesão.</p>
+  <span>R$ 47,90</span>
+  <a href="https://wa.me/5513912345678?text=Olá! Quero pedir uma pizza Quatro Queijos." class="pedido-btn" target="_blank">Pedir pelo WhatsApp</a>
+</div>
+
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>📍 Rua das Pizzas, 123 – Peruíbe, SP</p>
+      <p>📞 (13) 91234-5678 | 📱 <a href="https://wa.me/5513912345678" target="_blank">WhatsApp</a></p>
+      <p>⏰ Atendimento: todos os dias das 18h às 23h</p>
+      <p>🧑‍🍳 Mascote “Gustavo” criado por Luiz • Pizzaria Felix © 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
